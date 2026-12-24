@@ -49,20 +49,6 @@ WAYMARK addresses these challenges by:
 
 ---
 
-##  Screenshots
-
-Add your project screenshots inside the `docs/screenshots/` directory.
-
-| Dashboard | Ranking Results |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Results](docs/screenshots/results.png) |
-
-| Resume Screening | Resume Viewer |
-|---|---|
-| ![Screen](docs/screenshots/screen.png) | ![Resume](docs/screenshots/resume.png) |
-
----
-
 ##  Technologies Used
 
 - **HTML5** – Application structure.
