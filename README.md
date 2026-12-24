@@ -1,138 +1,446 @@
-WAYMARK
-WAYMARK is a recruitment decision-support tool. A recruiter picks a job description, WAYMARK reads every candidate's resume, calculates a match score from 0 to 100, ranks the candidates, and explains each score with matched skills, missing skills, strengths and areas that need a closer look.
-The whole application is one self-contained index.html file. There is no server, no database and no installation. Candidate data, job descriptions and the machine learning model run entirely in the browser.
-Problem statement
-Companies receive hundreds of resumes for every opening. Reading and comparing them by hand is slow, repetitive and inconsistent, and qualified people can be missed. WAYMARK reduces that effort by:
-accepting a job description and one or many resumes,
-extracting skills, education and experience from each resume,
-identifying the skills and requirements in the job description,
-comparing each candidate with the job using NLP and machine learning,
-calculating a matching score and ranking candidates by relevance,
-helping the recruiter quickly find the best people to evaluate further.
-The ranking is advice for the recruiter. It never rejects anyone automatically and does not make hiring decisions.
-Key features
-Area
-What you get
-Dashboard
-Totals, average match score, top three matches for the selected job, a chart of candidates per match level, candidates by field, the most common missing skills, and a panel explaining the model.
-Job descriptions
-13 ready-made jobs (IT and non-IT). Create your own by typing, pasting or uploading a PDF, DOCX or TXT file, and WAYMARK extracts the skills for you to edit before saving. A new job is screened as soon as it is saved.
-Candidates
-575 sample profiles with search by name or skill, filters for field, education and experience, and pagination.
-Resume viewer
-Every candidate opens as a clean white A4 resume that can be printed or saved as PDF.
-Screen a new resume
-Pick a job, upload PDF/DOCX/TXT files or paste resume text, and instantly see the score, rank, matched and missing skills, a radar chart, strengths and concerns.
-Screen existing candidates
-Rank the whole pool (or one field) against any job, including jobs you created.
-Ranking results
-Sortable table and a drag-and-drop pipeline (Pending, Shortlisted, Rejected), filters for score, status, skill and field, private notes, and CSV export.
-Explanations
-A "Why?" panel for every candidate with a radar chart, per-factor contribution and plain-language strengths and gaps.
-Shortlist
-Star any candidate from anywhere. A dedicated page lists everyone shortlisted, with the jobs they matched best, and exports to CSV.
+# WAYMARK – AI-Powered Resume Screening System
 
-Quick start
-No installation is required. You only need a modern browser (Chrome, Edge or Firefox).
-1. Get the project
+WAYMARK is an intelligent recruitment decision-support system designed to simplify and improve the resume screening process. It analyzes candidate resumes against job descriptions, calculates matching scores, ranks candidates, and provides detailed explanations to help recruiters make informed hiring decisions.
+
+The system evaluates skills, education, experience, projects, and certifications using Natural Language Processing (NLP) and Machine Learning techniques.
+
+> **Note:** WAYMARK assists recruiters in evaluating candidates. It does not automatically reject candidates or make final hiring decisions.
+
+---
+
+##  Project Overview
+
+The entire application runs through a single self-contained `index.html` file. No server, database, or installation is required.
+
+Candidate data, job descriptions, and the machine learning model run entirely within the browser.
+
+### Problem Statement
+
+Companies receive hundreds of resumes for every job opening. Manually reviewing and comparing resumes is time-consuming, repetitive, and inconsistent. Qualified candidates may also be overlooked during manual screening.
+
+WAYMARK addresses these challenges by:
+
+- Accepting one or multiple candidate resumes.
+- Extracting skills, education, and experience from resumes.
+- Identifying skills and requirements from job descriptions.
+- Comparing candidates against job requirements using NLP and Machine Learning.
+- Calculating matching scores and ranking candidates.
+- Providing detailed candidate evaluation reports.
+- Helping recruiters identify suitable candidates efficiently.
+
+---
+
+##  Key Features
+
+| Module | Description |
+|---|---|
+| **Dashboard** | Displays candidate statistics, average match scores, top three candidates, charts, missing skills, and model performance information. |
+| **Job Descriptions** | Includes 13 predefined job descriptions and allows recruiters to create custom job descriptions by typing, pasting, or uploading PDF, DOCX, and TXT files. |
+| **Candidate Management** | Provides 575 sample candidate profiles with search, filtering, and pagination. |
+| **Resume Viewer** | Displays candidate resumes in a clean A4 document format with print and PDF-saving options. |
+| **Screen New Resumes** | Allows recruiters to upload multiple resumes or paste resume text and instantly view screening results. |
+| **Screen Existing Candidates** | Screens the existing candidate database against predefined or newly created job descriptions. |
+| **Ranking System** | Ranks candidates based on matching scores with sortable tables and filtering options. |
+| **Candidate Pipeline** | Supports drag-and-drop candidate management through Pending, Shortlisted, and Rejected stages. |
+| **Candidate Analysis** | Provides detailed explanations, radar charts, matched skills, missing skills, strengths, and areas requiring further evaluation. |
+| **Shortlist Management** | Allows recruiters to shortlist candidates and export shortlisted candidate details as CSV files. |
+| **Private Notes** | Enables recruiters to maintain individual notes for candidates. |
+| **CSV Export** | Allows downloading screening results and shortlisted candidate information. |
+
+---
+
+##  Screenshots
+
+Add your project screenshots inside the `docs/screenshots/` directory.
+
+| Dashboard | Ranking Results |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Results](docs/screenshots/results.png) |
+
+| Resume Screening | Resume Viewer |
+|---|---|
+| ![Screen](docs/screenshots/screen.png) | ![Resume](docs/screenshots/resume.png) |
+
+---
+
+##  Technologies Used
+
+- **HTML5** – Application structure.
+- **CSS3** – Styling and user interface.
+- **JavaScript** – Application functionality and interactions.
+- **Natural Language Processing (NLP)** – Resume and job description analysis.
+- **Machine Learning** – Candidate matching and ranking.
+- **TF-IDF** – Text similarity calculation.
+- **Logistic Regression** – Candidate relevance prediction.
+- **Local Storage** – Browser-based data persistence.
+- **PDF.js** – PDF document processing.
+- **Mammoth.js** – DOCX document processing.
+
+---
+
+##  Getting Started
+
+### Prerequisites
+
+You only need:
+
+- A modern web browser (Google Chrome, Microsoft Edge, or Firefox).
+- Git (optional, for cloning the repository).
+
+No additional installation is required.
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/<your-username>/waymark.git
+```
+
+Navigate to the project directory:
+
+```bash
 cd waymark
-Or download the ZIP from GitHub and extract it.
-2. Open the app
-System
-Command (run inside the project folder)
-Windows (PowerShell or VS Code terminal)
+```
+
+Alternatively, download the ZIP file from GitHub and extract it.
+
+### 2. Run the Application
+
+**Windows:**
+
+```bash
 start index.html
-macOS
+```
+
+**macOS:**
+
+```bash
 open index.html
-Linux
+```
+
+**Linux:**
+
+```bash
 xdg-open index.html
+```
 
-You can also double-click index.html, or in VS Code install the Live Server extension, right-click index.html and choose Open with Live Server.
-3. Optional: run on a local web server
+You can also open the project in Visual Studio Code and use the Live Server extension.
+
+### 3. Optional: Run Using a Local Server
+
+```bash
 python -m http.server 8000
-Then open http://localhost:8000.
-The first load takes a few seconds while the model trains in your browser. If you ever see an old version after updating the files, press Ctrl + F5.
-How to use WAYMARK
-Dashboard – choose a job in the dropdown to see its best matches and charts.
-Job descriptions – open View job description to read a job, or Screen candidates to rank everyone against it. Use + New job description to add your own.
-Screen – use Screen a new resume to upload or paste a resume and see how that person fits a job, or Screen existing candidates to rank the pool against any job.
-Results – filter the ranking, open Why? for the explanation, open Resume for the full resume, add notes, and use ☆ to shortlist. Switch to Pipeline view to drag candidates between stages.
-Shortlisted – review everyone you picked across all jobs and export the list.
-Your uploaded candidates, custom jobs, results and shortlist are stored in your browser's local storage. Clearing the site data resets the app.
-How the screening works
-WAYMARK uses classical NLP and a small machine learning model. It does not call any external AI service.
-1. Skill extraction and normalisation A vocabulary of about 100 skills with aliases (for example Amazon Web Services and AWS, or JS and JavaScript) is matched against resumes and job descriptions. Requirements such as "AWS or Microsoft Azure" are treated as one either-or requirement.
-2. Context-aware skill credit A required skill earns full credit when it is both listed in the skills section and used in experience, projects or certifications. It earns 70% credit when it appears in only one place. Repeated keywords are not rewarded, and resume length does not increase the score.
-3. Six features for every candidate and job pair
-Feature
-What it measures
-Required skills
-Share of required skills covered
-Preferred skills
-Share of preferred skills covered
-TF-IDF similarity
-Cosine similarity between the job text and the resume (unigrams and bigrams, sublinear term frequency)
-Experience fit
-Years against the requested range, plus required skills used in work history
-Education match
-Matches the listed qualification, a related IT field, or a stated degree level
-Projects and certifications
-Relevance of projects and certifications to the job's skills
+```
 
-4. Trained model A logistic regression (standardised features, gradient descent, L2 regularisation) is trained in the browser each time the page loads. It learns from about 7,500 labelled candidate and job pairs and is evaluated on pairs it never saw during training (a held-out split by candidate). The dashboard reports the held-out accuracy, which is around 94% in testing.
-5. Final score
-score = 60 × model relevance probability  +  0.4 × weighted composite
-weighted composite = 40 × skills + 25 × similarity + 15 × experience + 10 × education + 10 × projects
-The weighted composite keeps the score transparent and stops it from saturating, and every ranking can be explained feature by feature.
-6. What is not used Name, gender, age, location and photos are never used in scoring.
-Honest note on the model. Training labels come from the role of each sample profile (for example, a Cloud Engineer profile counts as relevant to the Cloud Engineer job). That shows the pipeline works end to end, but the accuracy figure is not a measure of real-world hiring accuracy. Before using WAYMARK on real applicants, retrain it on your own recruiter-labelled outcomes and review it for bias.
-Sample data
-All candidate data in this repository is sample data for testing. Do not commit real candidate information to a public repository.
-data/candidates.json – 100 synthetic IT profiles generated for testing.
-data/dataset_candidates.json – 475 profiles imported from data/resume_dataset_2.csv (one record per unique email, with truncated skill names repaired).
-data/job_descriptions.json – 13 job descriptions: Python Developer, Full Stack Developer, Cloud Engineer, Data Scientist, Cybersecurity Analyst, Java Developer, DevOps Engineer, Data Analyst, Software Tester, Software Engineer, Financial Analyst, HR Executive and Marketing Manager.
-Project structure
-waymark/
-├── index.html                  # The complete app (data, model and UI in one file)
+Open the following address in your browser:
+
+```text
+http://localhost:8000
+```
+
+> **Note:** During the first load, the machine learning model takes a few seconds to train in the browser. If the application does not display the latest updates, refresh the page using `Ctrl + F5`.
+
+---
+
+##  How to Use WAYMARK
+
+1. **Dashboard:** Select a job description from the dropdown to view candidate statistics, top matches, and analysis charts.
+
+2. **Job Descriptions:** View predefined job descriptions or create new ones using the custom job description option.
+
+3. **Resume Screening:** Upload new resumes or screen existing candidates against selected job descriptions.
+
+4. **Screening Results:** View candidate rankings, matching scores, eligibility information, and detailed explanations.
+
+5. **Candidate Analysis:** Open the `Why?` section to understand matched skills, missing skills, strengths, and areas requiring further evaluation.
+
+6. **Resume Viewer:** Open individual candidate resumes to review their complete profiles.
+
+7. **Candidate Pipeline:** Manage candidates through Pending, Shortlisted, and Rejected stages.
+
+8. **Shortlisted Candidates:** View shortlisted candidates across different job descriptions and export the results.
+
+All uploaded candidates, custom job descriptions, screening results, notes, and shortlist information are stored in browser Local Storage.
+
+Clearing browser site data will reset the application data.
+
+---
+
+##  How the Screening System Works
+
+WAYMARK uses classical NLP techniques and a lightweight Machine Learning model. It does not depend on external AI services.
+
+### 1. Skill Extraction and Normalization
+
+The system uses a predefined vocabulary of approximately 100 skills with aliases.
+
+For example:
+
+- Amazon Web Services → AWS
+- JS → JavaScript
+
+It identifies relevant skills from resumes and job descriptions.
+
+Requirements such as "AWS or Microsoft Azure" are treated as either-or requirements.
+
+### 2. Context-Aware Skill Evaluation
+
+The system evaluates how skills are presented in candidate resumes.
+
+- **100% credit:** When a required skill appears in both the skills section and practical experience, projects, or certifications.
+- **70% credit:** When a required skill appears in only one relevant section.
+
+Repeated keywords do not increase the score, and longer resumes do not receive additional advantages.
+
+### 3. Candidate Evaluation Parameters
+
+WAYMARK evaluates candidates using six major features.
+
+| Parameter | Description |
+|---|---|
+| Required Skills | Measures the percentage of required skills covered by the candidate. |
+| Preferred Skills | Evaluates the candidate's coverage of preferred skills. |
+| TF-IDF Similarity | Calculates text similarity between the job description and resume using unigrams and bigrams. |
+| Experience Fit | Evaluates years of experience and required skills used in work history. |
+| Education Match | Evaluates qualification, related IT fields, and degree requirements. |
+| Projects & Certifications | Measures the relevance of projects and certifications to the job requirements. |
+
+### 4. Machine Learning Model
+
+WAYMARK uses Logistic Regression with:
+
+- Standardized features.
+- Gradient descent.
+- L2 regularization.
+
+The model is trained in the browser whenever the application loads.
+
+It learns from approximately 7,500 labelled candidate-job pairs and is evaluated using a held-out split based on candidates.
+
+The reported held-out accuracy is approximately 94% in testing.
+
+### 5. Final Matching Score
+
+The final score combines model relevance probability and a weighted composite score.
+
+**Formula:**
+
+```text
+Final Score = 60 × Model Relevance Probability + 0.4 × Weighted Composite
+```
+
+**Weighted Composite:**
+
+```text
+Weighted Composite =
+40 × Skills
++ 25 × Similarity
++ 15 × Experience
++ 10 × Education
++ 10 × Projects
+```
+
+This approach helps maintain score transparency and provides feature-wise explanations for candidate rankings.
+
+### 6. Fairness and Evaluation
+
+The following information is never used for candidate scoring:
+
+- Name
+- Gender
+- Age
+- Location
+- Photographs
+
+> **Important:** The training labels are based on the assigned roles of sample candidate profiles. Therefore, the reported accuracy demonstrates the working of the screening pipeline and should not be interpreted as real-world hiring accuracy. Before using WAYMARK with actual applicants, the model should be retrained using recruiter-labelled outcomes and evaluated for potential bias.
+
+---
+
+##  Sample Dataset
+
+The repository contains sample candidate data for testing and demonstration purposes.
+
+| File | Description |
+|---|---|
+| `candidates.json` | 100 synthetic IT candidate profiles. |
+| `dataset_candidates.json` | 475 imported candidate profiles. |
+| `job_descriptions.json` | 13 predefined job descriptions. |
+| `resume_dataset_2.csv` | Source dataset used for importing candidate profiles. |
+
+### Predefined Job Descriptions
+
+WAYMARK includes the following 13 job descriptions:
+
+1. Python Developer
+2. Full Stack Developer
+3. Cloud Engineer
+4. Data Scientist
+5. Cybersecurity Analyst
+6. Java Developer
+7. DevOps Engineer
+8. Data Analyst
+9. Software Tester
+10. Software Engineer
+11. Financial Analyst
+12. HR Executive
+13. Marketing Manager
+
+> **Data Privacy:** All candidate information included in this repository is sample data. Do not upload real candidate resumes or personal information to a public GitHub repository.
+
+---
+
+##  Project Structure
+
+```text
+WAYMARK/
+│
+├── index.html
 ├── README.md
 ├── LICENSE
+│
 ├── data/
-│   ├── candidates.json         # 100 synthetic IT profiles
-│   ├── dataset_candidates.json # 475 imported profiles
-│   ├── job_descriptions.json   # 13 job descriptions
-│   └── resume_dataset_2.csv    # Source file for the imported profiles
+│   ├── candidates.json
+│   ├── dataset_candidates.json
+│   ├── job_descriptions.json
+│   └── resume_dataset_2.csv
+│
 ├── tools/
-│   ├── template.html           # App source (HTML, CSS, JavaScript)
-│   ├── vocab.json              # Skill vocabulary and aliases
-│   ├── import_csv.py           # Converts the CSV into dataset_candidates.json
-│   └── build.py                # Embeds the data into template.html -> index.html
+│   ├── template.html
+│   ├── vocab.json
+│   ├── import_csv.py
+│   └── build.py
+│
 └── docs/
-    └── screenshots/            # Add your screenshots here
-Rebuilding from source
-index.html is generated. Edit tools/template.html or the files in data/, then rebuild:
+    └── screenshots/
+        ├── dashboard.png
+        ├── results.png
+        ├── screen.png
+        └── resume.png
+```
+
+### Directory Description
+
+- **index.html:** Complete application containing the user interface, data, and machine learning functionality.
+- **data/:** Contains candidate datasets, job descriptions, and source CSV files.
+- **tools/:** Contains application templates, skill vocabulary, and Python scripts.
+- **docs/screenshots/:** Stores application screenshots for project documentation.
+
+---
+
+##  Rebuilding from Source
+
+The `index.html` file is generated using the source template and data files.
+
+If you modify the application or dataset, follow these steps.
+
+### 1. Install Dependencies
+
+```bash
 pip install pandas
-python tools/import_csv.py   # only needed if you change the CSV
-python tools/build.py        # regenerates index.html
-To add a skill, add it with its aliases to tools/vocab.json and rebuild.
-Publishing on GitHub
+```
+
+### 2. Import Candidate Dataset
+
+Run this command only when the source CSV file has been modified.
+
+```bash
+python tools/import_csv.py
+```
+
+### 3. Rebuild the Application
+
+```bash
+python tools/build.py
+```
+
+This regenerates the `index.html` file.
+
+To add new skills, update `tools/vocab.json` with the required skills and aliases, then rebuild the application.
+
+---
+
+##  GitHub Deployment
+
+### Upload the Project to GitHub
+
+Initialize Git inside the project folder:
+
+```bash
 git init
+```
+
+Add all project files:
+
+```bash
 git add .
+```
+
+Commit the changes:
+
+```bash
 git commit -m "Initial release of WAYMARK"
+```
+
+Set the main branch:
+
+```bash
 git branch -M main
+```
+
+Connect your GitHub repository:
+
+```bash
 git remote add origin https://github.com/<your-username>/waymark.git
+```
+
+Push the project:
+
+```bash
 git push -u origin main
-To host it for free, open the repository on GitHub, go to Settings → Pages, choose Deploy from a branch, select main and the / (root) folder, and save. WAYMARK will be live at https://<your-username>.github.io/waymark/.
-Limitations
-Resume parsing is rule-based. It works best when resumes use common section headings such as Education, Experience, Projects and Skills. Scanned image PDFs are not supported.
-Reading PDF and DOCX files loads two small libraries (pdf.js and mammoth) from a CDN the first time, so it needs an internet connection once. TXT files and pasted text work offline.
-Data lives in your browser's local storage (about 5 MB), so it is per browser and per device. There is no multi-user support.
-Skill detection covers a fixed vocabulary of about 100 skills and English-language resumes.
-Scores are a decision aid. A recruiter should always review the resume and explanation before acting.
-Future enhancements
-Sentence-embedding similarity for deeper semantic matching.
-Training on recruiter feedback (shortlist and reject decisions) to improve the model over time.
-A backend with a database (for example Supabase or PostgreSQL), user accounts and shared shortlists.
-Side-by-side comparison of two to four candidates.
-OCR for scanned resumes and support for more languages.
-Bias and fairness audit reports, and interview scheduling.
+```
+
+### Deploy Using GitHub Pages
+
+WAYMARK can be hosted for free using GitHub Pages.
+
+1. Open your GitHub repository.
+2. Navigate to **Settings**.
+3. Select **Pages**.
+4. Under Build and Deployment, choose **Deploy from a branch**.
+5. Select the `main` branch.
+6. Select the `/ (root)` folder.
+7. Click **Save**.
+
+Your application will be accessible at:
+
+```text
+https://<your-username>.github.io/waymark/
+```
+
+---
+
+##  Limitations
+
+- Resume parsing is rule-based and works best with standard resume sections such as Education, Experience, Projects, and Skills.
+- Scanned image-based PDF resumes are not supported.
+- PDF and DOCX processing requires PDF.js and Mammoth.js libraries from a CDN, requiring an internet connection for initial loading.
+- TXT files and pasted resume text can be processed offline.
+- Candidate information is stored in browser Local Storage, with approximately 5 MB of available storage.
+- Data is specific to the browser and device. Multi-user functionality is not available.
+- Skill detection is limited to a predefined vocabulary of approximately 100 skills.
+- The system currently supports English-language resumes.
+- Matching scores are intended to support recruiter evaluation, not replace human decision-making.
+
+---
+
+##  Future Enhancements
+
+- Integration of sentence embeddings for deeper semantic resume matching.
+- Machine learning model improvement using recruiter feedback.
+- Backend integration with Supabase or PostgreSQL.
+- Secure user authentication and role-based access.
+- Shared candidate shortlists across recruiters.
+- Side-by-side comparison of multiple candidates.
+- OCR support for scanned resumes.
+- Multilingual resume processing.
+- Bias and fairness audit reports.
+- Interview scheduling and recruitment workflow integration.
