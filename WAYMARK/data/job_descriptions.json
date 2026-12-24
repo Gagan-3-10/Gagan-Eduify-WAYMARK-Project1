@@ -1,0 +1,454 @@
+[
+ {
+  "code": "JD-001",
+  "title": "Python Developer",
+  "department": "Software Development",
+  "experience": "0–2 Years",
+  "required": [
+   "Python",
+   "SQL",
+   "Object-Oriented Programming",
+   "REST APIs",
+   "Git/GitHub",
+   "Data Structures and Algorithms"
+  ],
+  "preferred": [
+   "Django",
+   "Flask",
+   "FastAPI",
+   "PostgreSQL",
+   "Docker",
+   "Basic Machine Learning"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Develop and maintain Python applications",
+   "Write clean and reusable code",
+   "Work with databases and APIs",
+   "Debug and troubleshoot applications",
+   "Collaborate with development teams",
+   "Participate in code reviews"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Python Developer to join our Software Development team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-002",
+  "title": "Full Stack Developer",
+  "department": "Web Development",
+  "experience": "1–3 Years",
+  "required": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "React.js",
+   "Node.js",
+   "SQL or MongoDB",
+   "REST APIs",
+   "Git/GitHub"
+  ],
+  "preferred": [
+   "TypeScript",
+   "Express.js",
+   "Tailwind CSS",
+   "Docker",
+   "Cloud Deployment"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Develop responsive frontend applications",
+   "Build and maintain backend APIs",
+   "Integrate frontend and backend services",
+   "Manage database operations",
+   "Troubleshoot application issues",
+   "Work with UI/UX and development teams"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Full Stack Developer to join our Web Development team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-003",
+  "title": "Cloud Engineer",
+  "department": "Cloud Infrastructure",
+  "experience": "0–2 Years",
+  "required": [
+   "AWS or Microsoft Azure",
+   "Linux",
+   "Networking Fundamentals",
+   "Cloud Computing",
+   "Virtualization",
+   "IAM",
+   "Cloud Storage and Compute Services"
+  ],
+  "preferred": [
+   "Docker",
+   "Kubernetes",
+   "Terraform",
+   "CI/CD",
+   "Python",
+   "Bash Scripting",
+   "Cloud Monitoring"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Assist in managing cloud infrastructure",
+   "Monitor cloud resources",
+   "Configure cloud services",
+   "Implement access management",
+   "Troubleshoot infrastructure issues",
+   "Support deployment and automation activities"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Cloud Engineer to join our Cloud Infrastructure team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-004",
+  "title": "Data Scientist",
+  "department": "Artificial Intelligence and Data Science",
+  "experience": "1–3 Years",
+  "required": [
+   "Python",
+   "SQL",
+   "Statistics",
+   "Machine Learning",
+   "Data Analysis",
+   "Pandas",
+   "NumPy",
+   "Data Visualization"
+  ],
+  "preferred": [
+   "Scikit-learn",
+   "TensorFlow",
+   "Power BI",
+   "Tableau",
+   "Deep Learning",
+   "Natural Language Processing"
+  ],
+  "education": "BSc Data Science, BSc Computer Science, BTech, BE, MCA, MSc or equivalent qualification.",
+  "responsibilities": [
+   "Analyze structured and unstructured datasets",
+   "Build machine learning models",
+   "Perform data preprocessing",
+   "Identify patterns and trends",
+   "Create visualizations and reports",
+   "Communicate analytical findings"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Data Scientist to join our Artificial Intelligence and Data Science team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-005",
+  "title": "Cybersecurity Analyst",
+  "department": "Information Security",
+  "experience": "0–2 Years",
+  "required": [
+   "Network Security",
+   "Linux",
+   "Cybersecurity Fundamentals",
+   "Vulnerability Assessment",
+   "Security Monitoring",
+   "TCP/IP",
+   "Security Tools"
+  ],
+  "preferred": [
+   "SIEM",
+   "Wireshark",
+   "Nmap",
+   "Burp Suite",
+   "Incident Response",
+   "Ethical Hacking Fundamentals"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Monitor security alerts",
+   "Identify potential security vulnerabilities",
+   "Assist with security assessments",
+   "Analyze suspicious network activities",
+   "Support incident response",
+   "Maintain security documentation"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Cybersecurity Analyst to join our Information Security team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-006",
+  "title": "Java Developer",
+  "department": "Software Development",
+  "experience": "1–4 Years",
+  "required": [
+   "Java",
+   "Spring Boot",
+   "Object-Oriented Programming",
+   "REST APIs",
+   "SQL",
+   "Git/GitHub"
+  ],
+  "preferred": [
+   "Microservices",
+   "Hibernate",
+   "Maven",
+   "Docker",
+   "Kubernetes",
+   "JUnit"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Develop Java and Spring Boot services",
+   "Design REST APIs and database schemas",
+   "Write unit tests",
+   "Review code and fix defects",
+   "Collaborate with product and QA teams"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Java Developer to join our Software Development team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-007",
+  "title": "DevOps Engineer",
+  "department": "Cloud Infrastructure",
+  "experience": "2–5 Years",
+  "required": [
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "CI/CD",
+   "Git/GitHub",
+   "Bash Scripting"
+  ],
+  "preferred": [
+   "AWS or Microsoft Azure",
+   "Terraform",
+   "Python",
+   "Cloud Monitoring",
+   "Microservices"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Build and maintain CI/CD pipelines",
+   "Containerise and orchestrate services",
+   "Automate infrastructure",
+   "Monitor system health",
+   "Support release management"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a DevOps Engineer to join our Cloud Infrastructure team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-008",
+  "title": "Data Analyst",
+  "department": "Artificial Intelligence and Data Science",
+  "experience": "0–3 Years",
+  "required": [
+   "SQL",
+   "Excel",
+   "Data Analysis",
+   "Data Visualization",
+   "Statistics"
+  ],
+  "preferred": [
+   "Power BI",
+   "Tableau",
+   "Python",
+   "Pandas",
+   "Forecasting"
+  ],
+  "education": "BCA, BSc, BTech, BE, MCA, MSc or equivalent qualification.",
+  "responsibilities": [
+   "Query and clean business data",
+   "Build dashboards and reports",
+   "Identify trends and insights",
+   "Present findings to stakeholders"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Data Analyst to join our Artificial Intelligence and Data Science team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-009",
+  "title": "Software Tester",
+  "department": "Quality Assurance",
+  "experience": "0–3 Years",
+  "required": [
+   "Software Testing",
+   "SQL",
+   "Git/GitHub",
+   "REST APIs",
+   "Selenium"
+  ],
+  "preferred": [
+   "Python",
+   "Java",
+   "Postman",
+   "CI/CD",
+   "Jira"
+  ],
+  "education": "BCA, BSc Computer Science, BTech, BE, MCA or equivalent qualification.",
+  "responsibilities": [
+   "Design and execute test cases",
+   "Automate regression tests",
+   "Log and track defects",
+   "Test REST APIs",
+   "Work with developers on releases"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Software Tester to join our Quality Assurance team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-010",
+  "title": "Software Engineer",
+  "department": "Software Development",
+  "experience": "2–8 Years",
+  "required": [
+   "Python or Java",
+   "Object-Oriented Programming",
+   "REST APIs",
+   "Git/GitHub",
+   "Docker",
+   "Microservices"
+  ],
+  "preferred": [
+   "Kubernetes",
+   "C++",
+   "Spring Boot",
+   "CI/CD",
+   "AWS or Microsoft Azure"
+  ],
+  "education": "Bachelor's degree in Computer Science or a related field (BCA, BSc, BTech, BE, MCA).",
+  "responsibilities": [
+   "Design and build scalable services",
+   "Write clean, tested code",
+   "Containerise and deploy microservices",
+   "Participate in design and code reviews",
+   "Mentor junior engineers"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Bengaluru, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Software Engineer to join our Software Development team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-011",
+  "title": "Financial Analyst",
+  "department": "Finance",
+  "experience": "2–8 Years",
+  "required": [
+   "Excel",
+   "Accounting",
+   "Financial Modeling",
+   "Budgeting",
+   "Forecasting",
+   "Valuation"
+  ],
+  "preferred": [
+   "Risk Analysis",
+   "Power BI",
+   "Tableau",
+   "SQL"
+  ],
+  "education": "Bachelor's or Master's degree in a relevant field or equivalent experience.",
+  "responsibilities": [
+   "Build financial models and forecasts",
+   "Prepare budgets and variance reports",
+   "Perform valuation analysis",
+   "Assess financial risk",
+   "Present insights to management"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Mumbai, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Financial Analyst to join our Finance team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-012",
+  "title": "HR Executive",
+  "department": "Human Resources",
+  "experience": "1–8 Years",
+  "required": [
+   "Recruitment",
+   "Talent Acquisition",
+   "Onboarding",
+   "HR Policies",
+   "Payroll",
+   "Compliance"
+  ],
+  "preferred": [
+   "Performance Management",
+   "Employee Engagement",
+   "Training"
+  ],
+  "education": "Bachelor's or Master's degree in a relevant field or equivalent experience.",
+  "responsibilities": [
+   "Manage end-to-end recruitment",
+   "Run onboarding for new hires",
+   "Maintain HR policies and compliance",
+   "Coordinate payroll with finance",
+   "Drive employee engagement"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Pune, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a HR Executive to join our Human Resources team.",
+  "additional": ""
+ },
+ {
+  "code": "JD-013",
+  "title": "Marketing Manager",
+  "department": "Marketing",
+  "experience": "3–8 Years",
+  "required": [
+   "Market Research",
+   "Campaign Management",
+   "Social Media",
+   "Google Analytics",
+   "SEO",
+   "Branding"
+  ],
+  "preferred": [
+   "SEM",
+   "Lead Generation",
+   "CRM",
+   "Content Strategy"
+  ],
+  "education": "Bachelor's or Master's degree in a relevant field or equivalent experience.",
+  "responsibilities": [
+   "Plan and run multi-channel campaigns",
+   "Analyse campaign performance",
+   "Manage brand and content strategy",
+   "Generate and nurture leads",
+   "Report on marketing ROI"
+  ],
+  "company": "WAYMARK Demo Corp",
+  "location": "Mumbai, India",
+  "employment_type": "Full-time",
+  "summary": "We are hiring a Marketing Manager to join our Marketing team.",
+  "additional": ""
+ }
+]
